@@ -2,6 +2,7 @@
 import Layout from '../layouts/Layout.astro';
 import Header from '../components/Header.astro';
 import Footer from '../components/Footer.astro';
+import NoteFeed from '../components/NoteFeed.astro';
 
 const base = import.meta.env.BASE_URL.replace(/\/$/, "");
 
@@ -152,6 +153,9 @@ const recentRecords = [
         </div>
       </div>
     </section>
+
+    <!-- 公式note最新記事（RSS自動取得） -->
+    <NoteFeed />
 
     <section class="join-banner">
       <div class="container">
