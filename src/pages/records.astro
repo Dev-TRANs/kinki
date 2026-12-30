@@ -5,6 +5,28 @@ import Footer from '../components/Footer.astro';
 
 const records = [
   {
+    vol: "第5回",
+    title: "第5回 近畿生徒会交流会",
+    date: "2026年9月23日(水・祝)",
+    time: "時間未定（確定後に更新）",
+    venue: "関西大学第一高等学校",
+    schools: 16,
+    participants: 41,
+    tag: "第3期初開催 / 過去最多参加",
+    summary: "第3期として再始動してから初の開催となった今回は、近畿各地から過去最多となる16校・41名の中高生が関西大学第一高等学校に集まり、活発な交流と意見交換を行いました。"
+  },
+  {
+    vol: "第4回",
+    title: "第4回 近畿生徒会交流会",
+    date: "2024年11月10日(日)",
+    time: "時間未定（確定後に更新）",
+    venue: "産経新聞 大阪本社",
+    schools: 12,
+    participants: 18,
+    tag: "産経新聞社 会場開催",
+    summary: "産経新聞社大阪本社様を会場として開催。近畿圏の中学・高校あわせて12校・18名の生徒会役員が参加し、他校の課題や活動事例についての意見交換およびワークショップを実施しました。"
+  },
+  {
     vol: "第3回",
     title: "第3回 近畿生徒会交流会",
     date: "2024年8月21日(水)",
@@ -69,6 +91,12 @@ const records = [
                 <span class="info-label">時間</span>
                 <span class="info-val">{item.time}</span>
               </div>
+              {item.schools && item.participants && (
+                <div class="info-row">
+                  <span class="info-label">参加規模</span>
+                  <span class="info-val">{item.schools}校 / {item.participants}名</span>
+                </div>
+              )}
               {item.theme && (
                 <div class="info-row">
                   <span class="info-label">テーマ</span>
